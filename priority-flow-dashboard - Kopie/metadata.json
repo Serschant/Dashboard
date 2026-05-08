@@ -1,0 +1,6 @@
+{
+  "name": "Priority Flow Dashboard",
+  "description": "A technical dashboard for monitoring data points with arrival times and temporal relevance, automatically sorted by priority.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
